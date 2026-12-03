@@ -86,6 +86,7 @@ export default function PulseCheck() {
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-center px-5 py-8 relative">
+      {stage !== "form" && (
       <div className="absolute top-7 left-1/2 -translate-x-1/2 flex items-center gap-2 annot">
         <div className="grid grid-cols-3 grid-rows-3 gap-[2px]">
           {Array.from({ length: 9 }).map((_, i) => (
@@ -98,6 +99,7 @@ export default function PulseCheck() {
         </div>
         PULSELOGICA
       </div>
+      )}
 
       <div className="card-dark w-full max-w-[560px] rounded-[18px] px-9 pt-10 pb-8 relative">
         {stage === "intro" && <IntroStage onStart={() => setStage("quiz")} />}
@@ -115,7 +117,9 @@ export default function PulseCheck() {
           />
         )}
 
-        {stage === "form" && <ContactForm onSubmit={handleContactSubmit} />}
+        {stage === "form" && (
+          <ContactForm totalQuestions={QUESTIONS.length} onSubmit={handleContactSubmit} />
+        )}
 
         {stage === "reveal" && <RevealStage track={track} onBook={() => setStage("booking")} />}
 

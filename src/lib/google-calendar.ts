@@ -109,15 +109,14 @@ export async function createBooking({
     calendarId,
     sendUpdates: "all",
     requestBody: {
-      summary: `Strategy Call — ${contact.firstName} ${contact.lastName} (${contact.businessName})`,
+      summary: `Strategy Call — ${contact.name} (${contact.businessName})`,
       description: [
         `**Email:** ${contact.email}`,
-        `**Mobile Number:** ${contact.mobileNumber || "—"}`,
         `**Website:** ${contact.website || "—"}`,
       ].join("\n"),
       start: { dateTime: startDate.toISOString(), timeZone: TIMEZONE },
       end: { dateTime: endDate.toISOString(), timeZone: TIMEZONE },
-      attendees: [{ email: contact.email, displayName: `${contact.firstName} ${contact.lastName}` }],
+      attendees: [{ email: contact.email, displayName: contact.name }],
     },
   });
 

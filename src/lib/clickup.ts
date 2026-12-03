@@ -11,13 +11,13 @@ const CUSTOM_FIELD_IDS = {
 const SOURCE_VALUE = "website diagnostic";
 
 function buildTaskName({ contact, track }: PulseCheckPayload) {
-  return `${contact.firstName} ${contact.lastName} — ${contact.businessName} (${track})`;
+  return `${contact.name} — ${contact.businessName} (${track})`;
 }
 
 function buildTaskDescription({ contact, answers, depAvg, urgAvg, overall, track, hotLead }: PulseCheckPayload) {
   const contactBlock = [
     `**Email:** ${contact.email}`,
-    `**Mobile Number:** ${contact.mobileNumber || "—"}`,
+    `**Consent to email:** ${contact.consentAt ?? "—"}`,
   ].join("\n");
 
   const answersBlock = answers
@@ -114,7 +114,7 @@ export async function createClickUpProspectSubpage(payload: PulseCheckPayload) {
       Authorization: apiToken,
     },
     body: JSON.stringify({
-      name: `${payload.contact.firstName} ${payload.contact.lastName}`,
+      name: payload.contact.name,
       parent: { id: leadsFolderId, type: 5 },
       visibility: "PUBLIC",
     }),
