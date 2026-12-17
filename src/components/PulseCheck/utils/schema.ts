@@ -20,21 +20,23 @@ const websiteSchema = z
   );
 
 export const contactSchema = z.object({
-  firstName: z.string().min(1, "First name is required"),
-  lastName: z.string().min(1, "Last name is required"),
-  email: z.string().min(1, "Email is required").email("Enter a valid email"),
-  businessName: z.string().min(1, "Business name is required"),
+  name: z.string().trim().min(1, "Your name is required"),
+  email: z.string().trim().min(1, "Work email is required").email("Enter a valid work email"),
+  businessName: z.string().trim().min(1, "Company name is required"),
   website: websiteSchema,
-  mobileNumber: z.string().optional(),
+  consent: z.literal(true, { message: "Please agree so we can email your result" }),
 });
 
 export type ContactFormValues = z.infer<typeof contactSchema>;
 
-export const CONTACT_INITIAL_VALUES: ContactFormValues = {
-  firstName: "",
-  lastName: "",
+type ContactFormState = Omit<ContactFormValues, "consent"> & { consent: boolean };
+
+export const CONTACT_INITIAL_VALUES: ContactFormState = {
+  name: "",
   email: "",
   businessName: "",
   website: "",
-  mobileNumber: "",
+  consent: false,
 };
+
+export type { ContactFormState };

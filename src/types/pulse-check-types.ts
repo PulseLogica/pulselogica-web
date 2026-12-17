@@ -9,7 +9,7 @@ export type PulseCheckAnswer = {
 };
 
 export type PulseCheckPayload = {
-  contact: ContactFormValues;
+  contact: ContactFormValues & { consentAt?: string };
   answers: PulseCheckAnswer[];
   depAvg: number;
   urgAvg: number;
