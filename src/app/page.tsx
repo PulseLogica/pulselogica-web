@@ -1,6 +1,7 @@
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import TrustStrip from "@/components/TrustStrip";
+import VideoBand from "@/components/VideoBand";
 import Phases from "@/components/Phases";
 import CaseStudies from "@/components/CaseStudies";
 import Proof from "@/components/Proof";
@@ -17,6 +18,7 @@ export default function Home() {
       <Nav />
       <Hero />
       <TrustStrip />
+      <VideoBand />
       <Phases />
       <CaseStudies />
       <Proof />
