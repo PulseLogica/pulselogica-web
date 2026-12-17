@@ -37,21 +37,21 @@ export default function BlogPostDetail({
 }) {
   return (
     <>
-      <header className="pt-28 pb-12 px-6 border-b border-white/10">
+      <header className="pt-28 pb-12 px-6 border-b border-line">
         <div className="max-w-3xl mx-auto text-center">
-          <Link href="/blog" className="annot inline-block mb-8 hover:text-white transition">
+          <Link href="/blog" className="annot inline-block mb-8 hover:text-ink transition">
             ← Back to blog
           </Link>
 
           {post.category && (
-            <span className="annot block mb-4" style={{ color: "var(--color-amber)" }}>
+            <span className="annot block mb-4 text-accent">
               {post.category.name}
             </span>
           )}
           <h1 className="text-4xl md:text-6xl font-light tracking-tight leading-[1.1]">
             {post.title}
           </h1>
-          <div className="mt-6 text-sm text-slate-500">
+          <div className="mt-6 text-sm text-sec">
             {post.author_name} · {formatDate(post.published_at)}
           </div>
         </div>
@@ -78,8 +78,7 @@ export default function BlogPostDetail({
           {post.tags.map((tag) => (
             <span
               key={tag.slug}
-              className="text-xs px-3 py-1.5 rounded-full"
-              style={{ background: "var(--color-white-soft)", color: "var(--color-slate)" }}
+              className="text-xs px-3 py-1.5 rounded-full bg-raised text-sec"
             >
               {tag.name}
             </span>
@@ -88,7 +87,7 @@ export default function BlogPostDetail({
       )}
 
       {relatedPosts.length > 0 && (
-        <section className="border-t border-white/10 py-20 px-6">
+        <section className="border-t border-line py-20 px-6">
           <div className="max-w-5xl mx-auto">
             <div className="annot text-center mb-10">More from the blog</div>
             <div className="grid md:grid-cols-3 gap-6">
@@ -99,7 +98,7 @@ export default function BlogPostDetail({
                   className="card-dark rounded-2xl p-6 block"
                 >
                   <h3 className="text-base font-semibold leading-snug mb-2">{related.title}</h3>
-                  <p className="text-sm text-slate-400 leading-relaxed line-clamp-2">
+                  <p className="text-sm text-sec leading-relaxed line-clamp-2">
                     {related.excerpt}
                   </p>
                 </Link>

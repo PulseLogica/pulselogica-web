@@ -18,14 +18,14 @@ export default function PrivacyPolicyPage() {
       <ScrollReveal />
       <Nav />
       <LegalPageLayout title="Pulselogica Website Privacy Policy" lastUpdated="July 24, 2026">
-        <p className="text-slate-400 leading-relaxed">
+        <p className="text-sec leading-relaxed">
           At Pulselogica (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;), we believe
           that simple, practical operations begin with complete transparency and respect for your
           data privacy. This Privacy Policy outlines how we collect, process, store, and protect
           your personal information when you visit our website (https://www.pulselogica.com/) or
           use features such as our &ldquo;Book a Call&rdquo; function.
         </p>
-        <p className="text-slate-400 leading-relaxed">
+        <p className="text-sec leading-relaxed">
           As a Personal Information Controller (PIC), Pulselogica handles all personal data in
           strict compliance with the Data Privacy Act of 2012 (Republic Act No. 10173), its
           Implementing Rules and Regulations (IRR), and NPC Circular No. 2023-04 on Consent and
@@ -38,22 +38,22 @@ export default function PrivacyPolicyPage() {
             providing you with practical operational advice or responding to your inquiries.
           </p>
           <div>
-            <p className="text-white font-medium mb-2">Information You Provide Directly:</p>
+            <p className="text-ink font-medium mb-2">Information You Provide Directly:</p>
             <BulletList
               items={[
                 <>
-                  <strong className="text-white">Email Address:</strong> Collected when you
+                  <strong className="text-ink">Email Address:</strong> Collected when you
                   submit a request through our &ldquo;Book a Call&rdquo; form.
                 </>,
                 <>
-                  <strong className="text-white">Name, Phone Number, &amp; Business Details:</strong>{" "}
+                  <strong className="text-ink">Name, Phone Number, &amp; Business Details:</strong>{" "}
                   Collected if provided voluntarily during call bookings or email communication.
                 </>,
               ]}
             />
           </div>
           <div>
-            <p className="text-white font-medium mb-2">Automated Site Information (Technical Data):</p>
+            <p className="text-ink font-medium mb-2">Automated Site Information (Technical Data):</p>
             <BulletList
               items={[
                 "Basic log data such as IP address, browser type, and page usage analytics to ensure security, stability, and proper site functionality. Where analytics or similar tracking tools use cookies, you will be presented with a cookie notice on your first visit, allowing you to accept or decline non-essential cookies.",
@@ -68,7 +68,7 @@ export default function PrivacyPolicyPage() {
             Legitimate Purpose, and Proportionality.
           </p>
           <p>
-            <strong className="text-white">Legal basis for processing.</strong> We process your
+            <strong className="text-ink">Legal basis for processing.</strong> We process your
             personal data on the basis of your consent, given when you voluntarily submit a form on
             this Website (e.g., the &ldquo;Book a Call&rdquo; form), and, where applicable, because
             processing is necessary to take steps at your request prior to entering into a service
@@ -78,15 +78,15 @@ export default function PrivacyPolicyPage() {
           <BulletList
             items={[
               <>
-                <strong className="text-white">Consultation Scheduling:</strong> To contact you
+                <strong className="text-ink">Consultation Scheduling:</strong> To contact you
                 and arrange consultations booked through our landing page.
               </>,
               <>
-                <strong className="text-white">Direct Communication:</strong> To answer your
+                <strong className="text-ink">Direct Communication:</strong> To answer your
                 questions regarding our operator-led transition services and system designs.
               </>,
               <>
-                <strong className="text-white">System Operations &amp; Security:</strong> To
+                <strong className="text-ink">System Operations &amp; Security:</strong> To
                 maintain the technical integrity, safety, and operational performance of our
                 website.
               </>,
@@ -102,7 +102,7 @@ export default function PrivacyPolicyPage() {
           <BulletList
             items={[
               <>
-                <strong className="text-white">Storage &amp; Protection:</strong> We implement
+                <strong className="text-ink">Storage &amp; Protection:</strong> We implement
                 strict physical, organizational, and technical security measures — including
                 encrypted channels and access controls — to protect your personal data from
                 unauthorized access, disclosure, alteration, or destruction.
@@ -110,7 +110,7 @@ export default function PrivacyPolicyPage() {
             ]}
           />
           <p>
-            <strong className="text-white">Retention:</strong> We retain personal data collected
+            <strong className="text-ink">Retention:</strong> We retain personal data collected
             through this Website only for as long as necessary to fulfill the purpose for which it
             was collected:
           </p>
@@ -135,20 +135,20 @@ export default function PrivacyPolicyPage() {
           <BulletList
             items={[
               <>
-                <strong className="text-white">Service Providers:</strong> We work with trusted
+                <strong className="text-ink">Service Providers:</strong> We work with trusted
                 infrastructure and productivity partners — including scheduling, workspace,
                 communication, and cloud hosting providers — who process data strictly under our
                 instructions and in compliance with the Data Privacy Act of 2012.
               </>,
               <>
-                <strong className="text-white">Cross-Border Data Transfers:</strong> Some of our
+                <strong className="text-ink">Cross-Border Data Transfers:</strong> Some of our
                 service providers process or store data on servers located outside the Philippines.
                 Where this occurs, we take reasonable steps to ensure such providers maintain a
                 comparable standard of data protection, consistent with Section 21 of the DPA&rsquo;s
                 Implementing Rules and Regulations.
               </>,
               <>
-                <strong className="text-white">Legal Requirements:</strong> We may disclose
+                <strong className="text-ink">Legal Requirements:</strong> We may disclose
                 information if required by law, legal process, or orders from competent Philippine
                 authorities.
               </>,
@@ -173,31 +173,31 @@ export default function PrivacyPolicyPage() {
           </p>
           <ol className="space-y-2 text-sm list-decimal list-inside">
             <li>
-              <strong className="text-white">Right to be Informed:</strong> The right to know how
+              <strong className="text-ink">Right to be Informed:</strong> The right to know how
               your data is collected and processed.
             </li>
             <li>
-              <strong className="text-white">Right to Access:</strong> The right to request copies
+              <strong className="text-ink">Right to Access:</strong> The right to request copies
               of the personal data we hold about you.
             </li>
             <li>
-              <strong className="text-white">Right to Object:</strong> The right to withhold or
+              <strong className="text-ink">Right to Object:</strong> The right to withhold or
               withdraw consent to data processing.
             </li>
             <li>
-              <strong className="text-white">Right to Erasure or Blocking:</strong> The right to
+              <strong className="text-ink">Right to Erasure or Blocking:</strong> The right to
               request the deletion or removal of your personal information.
             </li>
             <li>
-              <strong className="text-white">Right to Rectification:</strong> The right to correct
+              <strong className="text-ink">Right to Rectification:</strong> The right to correct
               inaccurate or outdated information.
             </li>
             <li>
-              <strong className="text-white">Right to Data Portability:</strong> The right to obtain
+              <strong className="text-ink">Right to Data Portability:</strong> The right to obtain
               a copy of your data in an electronic or structured format, where technically feasible.
             </li>
             <li>
-              <strong className="text-white">Right to Damages:</strong> The right to be indemnified
+              <strong className="text-ink">Right to Damages:</strong> The right to be indemnified
               for damages due to inaccurate, incomplete, or unauthorized use of personal data.
             </li>
           </ol>
@@ -213,16 +213,16 @@ export default function PrivacyPolicyPage() {
             please contact us directly:
           </p>
           <p>
-            <strong className="text-white">Entity:</strong> Pulselogica
+            <strong className="text-ink">Entity:</strong> Pulselogica
             <br />
-            <strong className="text-white">Data Protection Officer:</strong> John Christopher Azcarraga
+            <strong className="text-ink">Data Protection Officer:</strong> John Christopher Azcarraga
             <br />
-            <strong className="text-white">Email:</strong>{" "}
-            <a href="mailto:business@pulselogica.com" className="hover:text-white transition">
+            <strong className="text-ink">Email:</strong>{" "}
+            <a href="mailto:business@pulselogica.com" className="hover:text-ink transition">
               business@pulselogica.com
             </a>
             <br />
-            <strong className="text-white">Website:</strong> https://www.pulselogica.com/
+            <strong className="text-ink">Website:</strong> https://www.pulselogica.com/
           </p>
         </LegalSection>
 
