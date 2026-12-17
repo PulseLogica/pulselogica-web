@@ -518,3 +518,11 @@ html.theme-changing *::after {
   }
   .blog-content tbody tr:last-child td { border-bottom: 0; }
 }
+
+.scroll-cue {
+  animation: scroll-cue 1.8s ease-in-out infinite;
+}
+@keyframes scroll-cue {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}

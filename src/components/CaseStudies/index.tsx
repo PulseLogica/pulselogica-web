@@ -13,7 +13,7 @@ function Subsection({ label, children }: { label: string; children: React.ReactN
 
 export default function CaseStudies() {
   return (
-    <section id="cases" className="py-28 px-6 border-t border-line">
+    <section id="cases" className="py-28 px-6">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-20">
           <span className="annot">Proof in the field</span>

@@ -154,7 +154,7 @@ export default function Phases() {
   const stage = STAGES[active];
 
   return (
-    <section id="phases" className="py-28 px-6 border-t border-line">
+    <section id="phases" className="py-28 px-6">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
           <span className="annot">The Engagement</span>

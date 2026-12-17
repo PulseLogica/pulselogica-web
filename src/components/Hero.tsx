@@ -102,6 +102,20 @@ function Funnel() {
   );
 }
 
+function ScrollCue() {
+  return (
+    <a
+      href="#backs"
+      aria-label="See what is below"
+      className="scroll-cue sticky bottom-20 md:bottom-4 z-10 mx-auto mb-4 flex h-11 w-11 items-center justify-center rounded-full border border-line bg-bg text-ink"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M12 5v14M6 13l6 6 6-6" />
+      </svg>
+    </a>
+  );
+}
+
 function PulseDivider() {
   return (
     <div className={`relative max-w-[1440px] mx-auto ${PAGE_GUTTER} flex items-center`} aria-hidden="true">
@@ -116,16 +130,17 @@ function PulseDivider() {
 
 export default function Hero() {
   return (
-    <header className="relative overflow-hidden">
+    <header className="relative overflow-clip">
       <div className="grid-overlay absolute inset-0" aria-hidden="true" />
 
       <div
-        className={`relative max-w-[1440px] mx-auto ${PAGE_GUTTER} pt-12 md:pt-16 xl:pt-[88px] pb-12 md:pb-16 xl:pb-20 flex flex-wrap items-center justify-between gap-14`}
+        className={`relative max-w-[1440px] mx-auto ${PAGE_GUTTER} pt-12 md:pt-16 xl:pt-[88px] pb-8 flex flex-wrap items-center justify-between gap-14`}
       >
         <HeroCopy />
         <Funnel />
       </div>
 
+      <ScrollCue />
       <PulseDivider />
     </header>
   );

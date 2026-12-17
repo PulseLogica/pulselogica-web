@@ -14,19 +14,23 @@ const PROOF_POINTS = [
 
 export default function TrustStrip() {
   return (
-    <section className="max-w-[1440px] mx-auto px-4 md:px-8 xl:px-20 pt-14 pb-24">
-      <p className="mb-3 text-[13px] font-semibold uppercase tracking-[0.16em] text-sec">What backs this up</p>
-      <ol>
+    <section id="backs" className="scroll-mt-24 max-w-[1440px] mx-auto px-4 md:px-8 xl:px-20 pt-16 pb-12">
+      <h2 className="mb-10 text-[clamp(28px,3.6vw,40px)] font-semibold leading-[1.15] tracking-[-0.02em]">
+        What backs this up
+      </h2>
+      <ol className="flex flex-col gap-10 md:gap-8">
         {PROOF_POINTS.map((point) => (
           <li
             key={point.number}
-            className="flex flex-wrap items-baseline gap-x-8 gap-y-3 py-7 border-t border-line last:border-b"
+            className="grid grid-cols-[40px_1fr] items-baseline gap-x-4 gap-y-2 md:grid-cols-[56px_1fr_1fr] md:gap-x-8"
           >
-            <span className="flex-[0_0_56px] text-[15px] font-semibold tracking-[0.12em] text-num">{point.number}</span>
-            <span className="min-w-0 flex-[1_1_360px] text-[30px] font-semibold leading-[1.2] tracking-[-0.01em]">
+            <span className="text-base font-semibold tabular-nums text-num">{point.number}</span>
+            <h3 className="text-[clamp(21px,2.2vw,28px)] font-semibold leading-[1.25] tracking-[-0.01em]">
               {point.claim}
-            </span>
-            <span className="min-w-0 flex-[1_1_320px] text-[18px] leading-[1.5] text-sec">{point.meaning}</span>
+            </h3>
+            <p className="col-start-2 max-w-[52ch] text-[17px] leading-[1.55] text-sec md:col-start-3">
+              {point.meaning}
+            </p>
           </li>
         ))}
       </ol>

@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 export default function CTAFooter() {
   return (
     <>
-      <section id="book" className="py-28 px-6 border-t border-line bg-alt">
+      <section id="book" className="py-28 px-6 bg-alt">
         <div className="max-w-5xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl font-light tracking-tight leading-tight">
             The call is free. So is the clarity it gives you. —{" "}
