@@ -96,7 +96,7 @@ export default function PulseCheck() {
         href="/"
         className="annot absolute top-3.5 left-4 inline-flex items-center min-h-11 min-w-11 hover:text-ink transition"
       >
-        ← Back home
+        ← Back
       </Link>
       <ThemeToggle className="absolute top-3 right-4" />
       {stage !== "form" && (
