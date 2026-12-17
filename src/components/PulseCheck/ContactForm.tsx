@@ -31,9 +31,9 @@ function Field({
 
   return (
     <div>
-      <label htmlFor={name} className="mb-2 block text-[15px] font-semibold text-white">
+      <label htmlFor={name} className="mb-2 block text-[15px] font-semibold text-ink">
         {label}
-        {optional && <span className="font-normal text-slate-400"> (optional)</span>}
+        {optional && <span className="font-normal text-sec"> (optional)</span>}
       </label>
       <input
         id={name}
@@ -45,11 +45,12 @@ function Field({
         onBlur={formik.handleBlur}
         aria-invalid={Boolean(error)}
         aria-describedby={error ? `${name}-error` : undefined}
-        className="w-full rounded-[8px] border bg-white/[0.06] px-4 py-[14px] text-[17px] text-white outline-none transition focus:ring-2 focus:ring-amber/40"
-        style={{ borderColor: error ? "#ef4444" : "rgba(148,163,184,0.35)" }}
+        className={`w-full rounded-[8px] border bg-surface px-4 py-[14px] text-[17px] text-ink transition ${
+          error ? "border-danger" : "border-field"
+        }`}
       />
       {error && (
-        <p id={`${name}-error`} className="mt-1.5 text-xs text-red-400">
+        <p id={`${name}-error`} className="mt-1.5 text-xs text-danger">
           {error}
         </p>
       )}
@@ -76,12 +77,12 @@ export default function ContactForm({
   return (
     <form onSubmit={formik.handleSubmit} noValidate>
       <div className="mb-3 flex items-center justify-between">
-        <span className="text-[13px] font-bold tracking-[0.18em] text-white">PULSELOGICA</span>
-        <span className="text-[13px] text-slate-400">
+        <span className="text-[13px] font-bold tracking-[0.18em] text-ink">PULSELOGICA</span>
+        <span className="text-[13px] text-sec">
           {totalQuestions} of {totalQuestions} done
         </span>
       </div>
-      <div className="mb-7 h-[54px] w-full">
+      <div className="mb-7 h-[54px] w-full [[data-theme=dark]_&]:drop-shadow-[0_0_6px_rgba(255,122,0,0.5)]">
         <svg viewBox="0 0 500 54" preserveAspectRatio="none" className="h-full w-full overflow-visible">
           <path
             d={progress}
@@ -89,15 +90,15 @@ export default function ContactForm({
             strokeWidth={2.5}
             strokeLinecap="round"
             strokeLinejoin="round"
-            style={{ stroke: "var(--color-amber)", filter: "drop-shadow(0 0 6px rgba(255,122,0,0.5))" }}
+            style={{ stroke: "var(--color-amber)" }}
           />
         </svg>
       </div>
 
-      <h1 className="mb-3 text-[32px] font-extrabold leading-[1.1] tracking-[-0.01em] text-white">
-        Your result is <span className="font-serif font-normal italic text-amber">ready</span>.
+      <h1 className="mb-3 text-[32px] font-extrabold leading-[1.1] tracking-[-0.01em] text-ink">
+        Your result is <span className="emph">ready</span>.
       </h1>
-      <p className="mb-8 text-[17px] leading-[1.55] text-slate-400">
+      <p className="mb-8 text-[17px] leading-[1.55] text-sec">
         Tell us where to send it. You will see your result on the next screen.
       </p>
 
@@ -121,21 +122,21 @@ export default function ContactForm({
             aria-describedby={consentError ? "consent-error" : undefined}
             className="mt-1 h-5 w-5 shrink-0 cursor-pointer accent-[#FF7A00]"
           />
-          <span className="text-[14px] leading-[1.6] text-slate-400">
+          <span className="text-[14px] leading-[1.6] text-sec">
             I agree that PulseLogica may email me my result and follow up about it. I can unsubscribe
             any time.{" "}
             <a
               href="/privacy-policy"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-white underline underline-offset-2"
+              className="text-ink underline underline-offset-2"
             >
               Privacy Policy
             </a>
           </span>
         </label>
         {consentError && (
-          <p id="consent-error" className="mt-1.5 pl-9 text-xs text-red-400">
+          <p id="consent-error" className="mt-1.5 pl-9 text-xs text-danger">
             {consentError}
           </p>
         )}
@@ -144,7 +145,7 @@ export default function ContactForm({
       <button
         type="submit"
         disabled={formik.isSubmitting}
-        className="btn-primary mt-7 block w-full rounded-[10px] py-4 text-[17px] font-bold text-black"
+        className="btn-primary mt-7 block w-full rounded-[10px] py-4 text-[17px] font-bold"
       >
         {formik.isSubmitting ? "Sending…" : "See my result"}
       </button>

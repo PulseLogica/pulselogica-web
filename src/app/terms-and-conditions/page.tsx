@@ -18,7 +18,7 @@ export default function TermsAndConditionsPage() {
       <ScrollReveal />
       <Nav />
       <LegalPageLayout title="Pulselogica Terms and Conditions" lastUpdated="July 24, 2026">
-        <p className="text-slate-400 leading-relaxed">
+        <p className="text-sec leading-relaxed">
           Welcome to Pulselogica. By accessing or using our website
           (https://www.pulselogica.com/), you agree to comply with and be bound by the following
           Terms and Conditions. Please read them carefully.
@@ -36,13 +36,13 @@ export default function TermsAndConditionsPage() {
           <BulletList
             items={[
               <>
-                <strong className="text-white">Purpose:</strong> This Website serves as an
+                <strong className="text-ink">Purpose:</strong> This Website serves as an
                 informational platform introducing Pulselogica&rsquo;s operator-led systemization
                 and legacy transition services. It also enables visitors to schedule initial
                 consultation calls via our &ldquo;Book a Call&rdquo; functionality.
               </>,
               <>
-                <strong className="text-white">Permitted Use:</strong> You agree to use this site
+                <strong className="text-ink">Permitted Use:</strong> You agree to use this site
                 strictly for lawful purposes. You must not misuse forms, attempt unauthorized
                 access, or disrupt site security or performance.
               </>,
@@ -76,14 +76,14 @@ export default function TermsAndConditionsPage() {
           <BulletList
             items={[
               <>
-                <strong className="text-white">&ldquo;As-Is&rdquo; Basis:</strong> The Website and
+                <strong className="text-ink">&ldquo;As-Is&rdquo; Basis:</strong> The Website and
                 its contents are provided on an &ldquo;as is&rdquo; and &ldquo;as
                 available&rdquo; basis without warranties of any kind. While we strive for
                 accuracy, Pulselogica does not warrant that site functions will be uninterrupted
                 or error-free.
               </>,
               <>
-                <strong className="text-white">Limitation:</strong> To the maximum extent
+                <strong className="text-ink">Limitation:</strong> To the maximum extent
                 permitted under Philippine law, Pulselogica shall not be liable for any direct,
                 indirect, incidental, or consequential damages resulting from your use of or
                 inability to use this Website.
@@ -96,7 +96,7 @@ export default function TermsAndConditionsPage() {
           <p>
             Your privacy is vital to us. Any personal information submitted through the Website is
             handled according to our{" "}
-            <a href="/privacy-policy" className="hover:text-white transition underline">
+            <a href="/privacy-policy" className="hover:text-ink transition underline">
               Privacy Policy
             </a>{" "}
             and the Philippine Data Privacy Act of 2012.
@@ -124,14 +124,14 @@ export default function TermsAndConditionsPage() {
         <LegalSection heading="9. Contact Us">
           <p>For questions regarding these Terms and Conditions, please reach out to:</p>
           <p>
-            <strong className="text-white">Entity:</strong> Pulselogica
+            <strong className="text-ink">Entity:</strong> Pulselogica
             <br />
-            <strong className="text-white">Email:</strong>{" "}
-            <a href="mailto:business@pulselogica.com" className="hover:text-white transition">
+            <strong className="text-ink">Email:</strong>{" "}
+            <a href="mailto:business@pulselogica.com" className="hover:text-ink transition">
               business@pulselogica.com
             </a>
             <br />
-            <strong className="text-white">Website:</strong> https://www.pulselogica.com/
+            <strong className="text-ink">Website:</strong> https://www.pulselogica.com/
           </p>
         </LegalSection>
       </LegalPageLayout>

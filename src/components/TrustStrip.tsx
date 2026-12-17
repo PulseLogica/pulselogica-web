@@ -1,26 +1,42 @@
+const PROOF_POINTS = [
+  {
+    number: "01",
+    claim: "Tested on our own company first",
+    meaning: "We were the bottleneck. We fixed it before we offered the fix.",
+  },
+  { number: "02", claim: "A person checks every project", meaning: "Not only a tool." },
+  {
+    number: "03",
+    claim: "Built on a published AI framework",
+    meaning: "A clear way to decide where AI helps.",
+  },
+];
+
 export default function TrustStrip() {
   return (
-    <section className="border-t border-white/10 py-10 px-6">
-      <div className="max-w-5xl mx-auto">
-        <p className="annot text-center mb-8">Built on real operations, not a pitch deck</p>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 opacity-90">
-          <div className="text-center px-4">
-            <div className="text-sm text-slate-300">
-              We ran our own construction company through this first
-            </div>
-          </div>
-          <div className="text-center px-4 sm:border-x sm:border-white/10">
-            <div className="text-sm text-slate-300">
-              Built on Anthropic&rsquo;s 4D AI Fluency framework
-            </div>
-          </div>
-          <div className="text-center px-4">
-            <div className="text-sm text-slate-300">
-              Dedicated expert review on every project
-            </div>
-          </div>
-        </div>
-      </div>
+    <section
+      id="backs"
+      aria-labelledby="backs-label"
+      className="scroll-mt-24 max-w-[1440px] mx-auto px-4 md:px-8 xl:px-20 pt-14 pb-24"
+    >
+      <p id="backs-label" className="mb-3 text-[13px] font-semibold uppercase tracking-[0.16em] text-sec">
+        What backs this up
+      </p>
+      <ol className="border-b border-line">
+        {PROOF_POINTS.map((point) => (
+          <li key={point.number} className="flex flex-wrap items-center gap-x-8 gap-y-2 border-t border-line py-[22px]">
+            <span className="flex-[0_0_56px]">
+              <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-[var(--tile-bg)] text-[14px] font-semibold tracking-[0.06em] text-[var(--tile-fg)]">
+                {point.number}
+              </span>
+            </span>
+            <h3 className="min-w-0 flex-[1_1_320px] text-[22px] font-semibold leading-[1.25] tracking-[-0.01em]">
+              {point.claim}
+            </h3>
+            <p className="min-w-0 flex-[1_1_300px] text-base leading-[1.5] text-sec">{point.meaning}</p>
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }
