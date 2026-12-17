@@ -9,7 +9,7 @@ const BULLETS = [
 
 const CHIPS = [
   { text: "Who owns this step?", left: 0, top: 10, rotate: -3, delay: 0 },
-  { text: "What happens when I\u2019m out?", left: 150, top: 60, rotate: 2, delay: -0.9 },
+  { text: "What happens when I\u2019m out?", left: 150, top: 66, rotate: 2, delay: -0.9 },
   { text: "Where is the price list?", left: 10, top: 120, rotate: -1, delay: -1.8 },
   { text: "Why do jobs slip?", left: 190, top: 150, rotate: 3, delay: -2.7 },
   { text: "Who approves this?", left: 40, top: 200, rotate: 2, delay: -3.6 },
@@ -87,7 +87,7 @@ function QuestionChips() {
 
 function Funnel() {
   return (
-    <div className="min-w-0 w-full flex-[1_1_420px] max-w-[460px]">
+    <div className="min-w-0 w-full flex-[1_1_420px] max-w-[460px] mx-auto lg:mr-0">
       <QuestionChips />
       <svg viewBox="0 0 460 70" className="block w-full h-[70px]" aria-hidden="true">
         {FLOW_PATHS.map((d) => (

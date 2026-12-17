@@ -55,7 +55,7 @@
   --navbg: #0A0F1D;
   --surface: rgba(255, 255, 255, 0.028);
   --raised: rgba(255, 255, 255, 0.06);
-  --field-bd: rgba(148, 163, 184, 0.35);
+  --field-bd: rgba(148, 163, 184, 0.6);
   --track: rgba(148, 163, 184, 0.2);
   --accent-text: #FF7A00;
   --accent-edge: #FF7A00;
@@ -218,7 +218,10 @@ html.theme-changing *::after {
   }
   :root:not([data-theme="dark"]) .emph {
     color: var(--ink);
-    background: var(--color-amber-wash);
+    background-image: linear-gradient(var(--color-amber-wash), var(--color-amber-wash));
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 100% 78%;
     padding: 0 0.12em;
     border-radius: 6px;
     -webkit-box-decoration-break: clone;

@@ -13,7 +13,7 @@ const LINKS = [
 ];
 
 const HEADER_BUTTON_CLASS =
-  "btn-primary inline-flex items-center justify-center text-[15px] font-semibold px-[22px] py-3 rounded-[10px]";
+  "btn-primary inline-flex items-center justify-center whitespace-nowrap text-[15px] font-semibold px-[22px] py-3 rounded-[10px]";
 
 function NavLink({ href, label, onClick }: { href: string; label: string; onClick?: () => void }) {
   // In-page anchors (e.g. "#phases") need to resolve against the homepage
@@ -23,7 +23,7 @@ function NavLink({ href, label, onClick }: { href: string; label: string; onClic
   const resolvedHref = href.startsWith("#") ? `/${href}` : href;
 
   return (
-    <Link href={resolvedHref} onClick={onClick} className="text-sec hover:text-ink transition">
+    <Link href={resolvedHref} onClick={onClick} className="whitespace-nowrap text-sec hover:text-ink transition">
       {label}
     </Link>
   );
@@ -74,12 +74,12 @@ export default function Nav() {
     <nav className="sticky top-0 z-50 bg-navbg border-b border-line">
       <div className="max-w-[1440px] mx-auto px-4 md:px-8 xl:px-20 py-3 md:py-5 flex items-center justify-between gap-4">
         <Logo />
-        <div className="hidden md:flex gap-8 text-sm">
+        <div className="hidden md:flex gap-5 lg:gap-8 text-sm">
           {LINKS.map((link) => (
             <NavLink key={link.href} href={link.href} label={link.label} />
           ))}
         </div>
-        <div className="flex items-center gap-3 md:gap-5">
+        <div className="flex shrink-0 items-center gap-3 lg:gap-5">
           <ThemeToggle />
           <a href={BOOK_STRATEGY_SESSION_URL} className={`hidden md:inline-flex ${HEADER_BUTTON_CLASS}`}>
             Take the Pulse Check
