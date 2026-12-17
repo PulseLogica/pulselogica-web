@@ -88,9 +88,7 @@ export default function PulseCheck() {
 
   return (
     <div
-      className={`min-h-screen flex flex-col items-center justify-center px-5 pb-8 relative ${
-        stage === "form" ? "pt-16" : "pt-8"
-      }`}
+      className="min-h-screen flex flex-col items-center justify-center px-5 pt-16 pb-8 relative"
     >
       <Link
         href="/"
