@@ -14,7 +14,7 @@ const PROOF_POINTS = [
 
 export default function TrustStrip() {
   return (
-    <section id="backs" className="scroll-mt-24 max-w-[1440px] mx-auto px-4 md:px-8 xl:px-20 pt-16 pb-12">
+    <section className="max-w-[1440px] mx-auto px-4 md:px-8 xl:px-20 pt-16 pb-4">
       <h2 className="mb-10 text-[clamp(28px,3.6vw,40px)] font-semibold leading-[1.15] tracking-[-0.02em]">
         What backs this up
       </h2>
@@ -34,6 +34,15 @@ export default function TrustStrip() {
           </li>
         ))}
       </ol>
+      <a
+        href="#phases"
+        aria-label="See how it works"
+        className="scroll-cue mx-auto mt-12 flex h-11 w-11 items-center justify-center rounded-full border border-line text-ink"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M12 5v14M6 13l6 6 6-6" />
+        </svg>
+      </a>
     </section>
   );
 }
