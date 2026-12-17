@@ -24,14 +24,13 @@ export default function Stepper({
             onClick={() => isClickable && onStepClick(i)}
             aria-label={`Question ${i + 1}`}
             aria-current={isCurrent ? "step" : undefined}
-            className="h-6 w-6 rounded-full text-[11px] font-semibold flex items-center justify-center transition disabled:cursor-not-allowed"
-            style={
+            className={`h-6 w-6 rounded-full text-[11px] font-semibold flex items-center justify-center transition disabled:cursor-not-allowed ${
               isCurrent
-                ? { background: "var(--color-amber)", color: "#000" }
+                ? "bg-amber text-onamber"
                 : isAnswered
-                ? { border: "1.5px solid var(--color-amber)", color: "var(--color-amber)" }
-                : { border: "1.5px solid rgba(148,163,184,0.3)", color: "var(--color-slate)" }
-            }
+                ? "border-[1.5px] border-edge text-accent"
+                : "border-[1.5px] border-track text-sec"
+            }`}
           >
             {i + 1}
           </button>

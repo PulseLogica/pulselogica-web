@@ -86,13 +86,12 @@ export default function PulseCheck() {
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-center px-5 py-8 relative">
-      <div className="absolute top-7 left-1/2 -translate-x-1/2 flex items-center gap-2 annot">
+      <div className="absolute top-7 left-1/2 -translate-x-1/2 flex items-center gap-2 annot text-ink">
         <div className="grid grid-cols-3 grid-rows-3 gap-[2px]">
           {Array.from({ length: 9 }).map((_, i) => (
             <span
               key={i}
-              className="w-1 h-1 rounded-[1px]"
-              style={{ background: i === 2 ? "var(--color-amber)" : "rgba(148,163,184,0.3)" }}
+              className={`w-1 h-1 rounded-[1px] ${i === 2 ? "bg-amber" : "bg-track"}`}
             />
           ))}
         </div>
@@ -124,8 +123,8 @@ export default function PulseCheck() {
         )}
       </div>
 
-      <div className="mt-6 text-xs text-slate-500/60 tracking-wide">
-        Where your <span className="font-serif italic text-amber/70">pulse</span> becomes logic.
+      <div className="mt-6 text-xs text-sec tracking-wide">
+        Where your <span className="font-serif italic text-accent">pulse</span> becomes logic.
       </div>
     </div>
   );

@@ -16,13 +16,13 @@ export default function BlogIndex({ posts }: { posts: BlogPostListItem[] }) {
           <h1 className="mt-5 text-4xl md:text-5xl font-light tracking-tight">
             The Pulselogica Blog
           </h1>
-          <p className="mt-4 text-lg text-slate-400 max-w-xl mx-auto">
+          <p className="mt-4 text-lg text-sec max-w-xl mx-auto">
             Notes on systems, operations, and running a business that doesn&rsquo;t depend on you.
           </p>
         </div>
 
         {posts.length === 0 ? (
-          <p className="text-center text-slate-400">No posts published yet — check back soon.</p>
+          <p className="text-center text-sec">No posts published yet — check back soon.</p>
         ) : (
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {posts.map((post) => (
@@ -43,15 +43,15 @@ export default function BlogIndex({ posts }: { posts: BlogPostListItem[] }) {
                 )}
                 <div className="p-6 flex flex-col flex-1">
                   {post.category && (
-                    <span className="annot mb-3" style={{ color: "var(--color-amber)" }}>
+                    <span className="annot mb-3 text-accent">
                       {post.category.name}
                     </span>
                   )}
                   <h2 className="text-xl font-semibold leading-snug mb-2">{post.title}</h2>
-                  <p className="text-sm text-slate-400 leading-relaxed line-clamp-3 mb-4">
+                  <p className="text-sm text-sec leading-relaxed line-clamp-3 mb-4">
                     {post.excerpt}
                   </p>
-                  <div className="mt-auto text-xs text-slate-500">
+                  <div className="mt-auto text-xs text-sec">
                     {post.author_name} · {formatDate(post.published_at)}
                   </div>
                 </div>

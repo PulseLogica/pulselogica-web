@@ -5,9 +5,7 @@ import { cases } from "./constants";
 function Subsection({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="mt-6 first:mt-0">
-      <div className="annot mb-3" style={{ color: "var(--color-amber)" }}>
-        {label}
-      </div>
+      <div className="annot mb-3 text-accent">{label}</div>
       {children}
     </div>
   );
@@ -15,7 +13,7 @@ function Subsection({ label, children }: { label: string; children: React.ReactN
 
 export default function CaseStudies() {
   return (
-    <section id="cases" className="py-28 px-6 border-t border-white/10">
+    <section id="cases" className="py-28 px-6 border-t border-line">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-20">
           <span className="annot">Proof in the field</span>
@@ -30,11 +28,11 @@ export default function CaseStudies() {
               <h3 className="text-2xl md:text-3xl font-semibold leading-tight">{c.title}</h3>
 
               <Subsection label="Challenge">
-                <p className="text-slate-400 leading-relaxed">{c.challenge}</p>
+                <p className="text-sec leading-relaxed">{c.challenge}</p>
               </Subsection>
 
               <Subsection label="Solution">
-                <p className="text-slate-400 leading-relaxed mb-4">{c.solutionIntro}</p>
+                <p className="text-sec leading-relaxed mb-4">{c.solutionIntro}</p>
                 <BulletList items={c.solution} />
               </Subsection>
 
@@ -43,13 +41,12 @@ export default function CaseStudies() {
               </Subsection>
 
               <Subsection label="Impact">
-                <p className="text-slate-400 leading-relaxed">{c.impact}</p>
+                <p className="text-sec leading-relaxed">{c.impact}</p>
               </Subsection>
 
               <Link
                 href={`/case-studies/${c.slug}`}
-                className="mt-8 inline-block text-sm font-medium"
-                style={{ color: "var(--color-amber)" }}
+                className="link-accent mt-8 inline-block text-sm font-medium"
               >
                 Read the full case study →
               </Link>

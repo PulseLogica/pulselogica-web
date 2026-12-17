@@ -18,13 +18,12 @@ function formatCountdown(msRemaining: number) {
 
 function Logo() {
   return (
-    <div className="flex items-center justify-center gap-2 annot mb-8">
+    <div className="flex items-center justify-center gap-2 annot text-ink mb-8">
       <div className="grid grid-cols-3 grid-rows-3 gap-[2px]">
         {Array.from({ length: 9 }).map((_, i) => (
           <span
             key={i}
-            className="w-1 h-1 rounded-[1px]"
-            style={{ background: i === 2 ? "var(--color-amber)" : "rgba(148,163,184,0.3)" }}
+            className={`w-1 h-1 rounded-[1px] ${i === 2 ? "bg-amber" : "bg-track"}`}
           />
         ))}
       </div>
@@ -130,19 +129,19 @@ export default function UnlockPage({ orderReference }: { orderReference: string 
       <Logo />
 
       <div className="card-dark w-full max-w-[440px] rounded-[18px] px-9 pt-10 pb-8 text-center">
-        <div className="text-[11px] tracking-[0.12em] uppercase text-slate-400 mb-5">
+        <div className="text-[11px] tracking-[0.12em] uppercase text-sec mb-5">
           Unlock your Operational Blueprint
         </div>
 
-        {view === "loading" && <p className="text-slate-400">Generating your QR code…</p>}
+        {view === "loading" && <p className="text-sec">Generating your QR code…</p>}
 
         {view === "error" && (
           <>
-            <p className="text-slate-400 mb-6">Something went wrong generating the QR code.</p>
+            <p className="text-sec mb-6">Something went wrong generating the QR code.</p>
             <button
               type="button"
               onClick={requestQr}
-              className="btn-primary inline-block text-black font-bold text-[15px] px-6 py-3 rounded-[10px]"
+              className="btn-primary inline-block font-bold text-[15px] px-6 py-3 rounded-[10px]"
             >
               Try again
             </button>
@@ -151,17 +150,12 @@ export default function UnlockPage({ orderReference }: { orderReference: string 
 
         {(view === "qr" || view === "expired") && qr && (
           <>
-            <div className="font-serif italic text-[28px] leading-[1.1] text-amber mb-6">
+            <div className="font-serif italic text-[28px] leading-[1.1] text-accent mb-6">
               {formatPrice(qr.unlockPriceCentavos)}
             </div>
 
             <div
-              className="relative inline-block p-4 rounded-2xl mb-4"
-              style={{
-                background: "rgba(255,122,0,.06)",
-                border: "1px solid rgba(255,122,0,.35)",
-                boxShadow: "0 0 40px 0 rgba(255,122,0,0.15)",
-              }}
+              className="qr-frame relative inline-block p-4 rounded-2xl mb-4 bg-tint border border-amber"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -172,7 +166,7 @@ export default function UnlockPage({ orderReference }: { orderReference: string 
               />
               {view === "expired" && (
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="text-xs font-semibold uppercase tracking-wide text-slate-300 bg-black/70 px-3 py-1.5 rounded-full">
+                  <span className="text-xs font-semibold uppercase tracking-wide text-white bg-black/70 px-3 py-1.5 rounded-full">
                     Expired
                   </span>
                 </div>
@@ -180,19 +174,19 @@ export default function UnlockPage({ orderReference }: { orderReference: string 
             </div>
 
             {view === "qr" ? (
-              <p className="text-xs text-slate-500 mb-6">Expires in {formatCountdown(msRemaining)}</p>
+              <p className="text-xs text-sec mb-6">Expires in {formatCountdown(msRemaining)}</p>
             ) : (
-              <p className="text-xs text-slate-500 mb-6">This QR code has expired.</p>
+              <p className="text-xs text-sec mb-6">This QR code has expired.</p>
             )}
 
-            <p className="text-sm text-slate-400 mb-6">
+            <p className="text-sm text-sec mb-6">
               Scan with GCash, Maya, or any QR Ph-enabled banking app.
             </p>
 
             <button
               type="button"
               onClick={requestQr}
-              className="btn-secondary inline-block text-white font-semibold text-sm px-6 py-3 rounded-[10px]"
+              className="btn-secondary inline-block font-semibold text-sm px-6 py-3 rounded-[10px]"
             >
               Regenerate QR
             </button>
@@ -202,21 +196,20 @@ export default function UnlockPage({ orderReference }: { orderReference: string 
         {view === "paid" && (
           <>
             <div
-              className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-5 text-lg font-extrabold"
-              style={{ background: "var(--color-amber)", color: "#0A0F1D" }}
+              className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-5 text-lg font-extrabold bg-amber text-onamber"
             >
               ✓
             </div>
-            <div className="font-serif italic text-[32px] leading-[1.1] text-amber mb-4">
+            <div className="font-serif italic text-[32px] leading-[1.1] text-accent mb-4">
               Payment received
             </div>
-            <p className="text-slate-400">Check your inbox — your unlocked Blueprint is on its way.</p>
+            <p className="text-sec">Check your inbox — your unlocked Blueprint is on its way.</p>
           </>
         )}
       </div>
 
-      <div className="mt-6 text-xs text-slate-500/60 tracking-wide">
-        Where your <span className="font-serif italic text-amber/70">pulse</span> becomes logic.
+      <div className="mt-6 text-xs text-sec tracking-wide">
+        Where your <span className="font-serif italic text-accent">pulse</span> becomes logic.
       </div>
     </div>
   );

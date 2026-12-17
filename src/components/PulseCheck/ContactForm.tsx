@@ -21,7 +21,7 @@ function Field({
 
   return (
     <div>
-      <label htmlFor={name} className="annot mb-2 block" style={{ color: "var(--color-slate)" }}>
+      <label htmlFor={name} className="annot mb-2 block">
         {label}
         {optional && <span className="normal-case tracking-normal"> (optional)</span>}
       </label>
@@ -32,10 +32,12 @@ function Field({
         value={formik.values[name]}
         onChange={formik.handleChange}
         onBlur={formik.handleBlur}
-        className="w-full bg-white/[0.02] border rounded-[10px] px-[16px] py-[12px] text-[15px] text-cream outline-none transition"
-        style={{ borderColor: error ? "#ef4444" : "rgba(148,163,184,0.25)" }}
+        aria-invalid={error ? true : undefined}
+        className={`w-full bg-surface border rounded-[10px] px-[16px] py-[12px] text-[15px] text-ink transition ${
+          error ? "border-danger" : "border-field"
+        }`}
       />
-      {error && <p className="mt-1.5 text-xs text-red-400">{error}</p>}
+      {error && <p className="mt-1.5 text-xs text-danger">{error}</p>}
     </div>
   );
 }
@@ -53,10 +55,10 @@ export default function ContactForm({
 
   return (
     <form onSubmit={formik.handleSubmit}>
-      <div className="annot mb-3.5" style={{ color: "var(--color-amber)" }}>
+      <div className="annot mb-3.5 text-accent">
         Almost there
       </div>
-      <div className="text-[22px] leading-[1.45] font-medium text-cream mb-7">
+      <div className="text-[22px] leading-[1.45] font-medium text-ink mb-7">
         Where should we send your results?
       </div>
 
@@ -74,7 +76,7 @@ export default function ContactForm({
       <button
         type="submit"
         disabled={formik.isSubmitting}
-        className="btn-primary block w-full text-black font-bold text-[15px] py-3.5 rounded-lg mt-7"
+        className="btn-primary block w-full font-bold text-[15px] py-3.5 rounded-lg mt-7"
       >
         {formik.isSubmitting ? "Submitting…" : "See My Results"}
       </button>

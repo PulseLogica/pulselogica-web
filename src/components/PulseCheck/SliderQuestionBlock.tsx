@@ -15,10 +15,10 @@ export default function SliderQuestionBlock({
 
   return (
     <div className="pt-1.5">
-      <div className="font-serif italic text-4xl text-amber mb-6 text-center">
+      <div className="font-serif italic text-4xl text-accent mb-6 text-center">
         {val}
         {val === question.max ? "+" : ""}
-        <span className="text-base font-sans not-italic text-slate-400 ml-2">{question.unit}</span>
+        <span className="text-base font-sans not-italic text-sec ml-2">{question.unit}</span>
       </div>
       <input
         type="range"
@@ -28,13 +28,13 @@ export default function SliderQuestionBlock({
         value={val}
         onChange={(e) => setVal(parseInt(e.target.value, 10))}
       />
-      <div className="flex justify-between text-xs text-slate-400 mb-6">
+      <div className="flex justify-between text-xs text-sec mb-6">
         <span>{question.minLabel}</span>
         <span>{question.maxLabel}</span>
       </div>
       <button
         onClick={() => onConfirm(val)}
-        className="btn-primary block w-full text-black font-bold text-[15px] py-3.5 rounded-lg"
+        className="btn-primary block w-full font-bold text-[15px] py-3.5 rounded-lg"
       >
         Continue
       </button>
