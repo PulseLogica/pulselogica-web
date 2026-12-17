@@ -19,7 +19,7 @@ export default function ScrollCue() {
     <a
       href="#backs"
       aria-label="See what is below"
-      className={`scroll-cue fixed bottom-20 md:bottom-4 left-1/2 -ml-[22px] z-30 flex h-11 w-11 items-center justify-center rounded-full border border-line bg-bg text-ink ${
+      className={`scroll-cue fixed bottom-20 md:bottom-4 left-1/2 -ml-[22px] z-30 hidden md:flex h-11 w-11 items-center justify-center rounded-full border border-line bg-bg text-ink ${
         atTop ? "" : "invisible"
       }`}
     >

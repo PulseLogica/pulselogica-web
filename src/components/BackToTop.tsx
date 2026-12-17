@@ -18,7 +18,7 @@ export default function BackToTop() {
     <button
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       aria-label="Back to top"
-      className="fixed bottom-20 md:bottom-8 right-4 md:right-8 z-40 h-11 w-11 flex items-center justify-center rounded-full bg-navbg border border-line hover:border-field transition"
+      className="fixed bottom-[calc(var(--sticky-cta-h,0px)+16px)] md:bottom-8 right-4 md:right-8 z-40 h-11 w-11 flex items-center justify-center rounded-full bg-navbg border border-line hover:border-field transition"
     >
       <svg
         width="16"

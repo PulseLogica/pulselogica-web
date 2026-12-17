@@ -211,7 +211,7 @@ export default function Phases() {
               href={BOOK_STRATEGY_SESSION_URL}
               className="btn-primary inline-flex items-center gap-2 font-bold text-sm px-6 py-3 rounded-[10px]"
             >
-              Book the Discovery Call
+              Take the 2-minute Pulse Check
               <span aria-hidden="true">→</span>
             </a>
           </div>

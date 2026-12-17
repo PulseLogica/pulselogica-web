@@ -52,6 +52,7 @@ function HeroCopy() {
       </ul>
 
       <a
+        id="hero-cta"
         href={BOOK_STRATEGY_SESSION_URL}
         className="btn-primary glow mt-10 inline-flex items-center gap-2 text-[17px] font-semibold px-7 py-4 rounded-xl"
       >
