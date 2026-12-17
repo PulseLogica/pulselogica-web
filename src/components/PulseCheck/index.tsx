@@ -9,6 +9,7 @@ import QuizStage from "./QuizStage";
 import ContactForm from "./ContactForm";
 import RevealStage from "./RevealStage";
 import BookingCalendar from "./BookingCalendar";
+import ThemeToggle from "@/components/ThemeToggle";
 
 type Stage = "intro" | "quiz" | "form" | "reveal" | "booking";
 
@@ -86,6 +87,7 @@ export default function PulseCheck() {
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-center px-5 py-8 relative">
+      <ThemeToggle className="absolute top-3 right-4" />
       <div className="absolute top-7 left-1/2 -translate-x-1/2 flex items-center gap-2 annot text-ink">
         <div className="grid grid-cols-3 grid-rows-3 gap-[2px]">
           {Array.from({ length: 9 }).map((_, i) => (

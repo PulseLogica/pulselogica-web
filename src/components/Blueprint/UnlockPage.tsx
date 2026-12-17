@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import ThemeToggle from "@/components/ThemeToggle";
 
 type QrState = { qrImageUrl: string; expiresAt: string; unlockPriceCentavos: number };
 type ViewState = "loading" | "qr" | "expired" | "paid" | "error";
@@ -125,7 +126,8 @@ export default function UnlockPage({ orderReference }: { orderReference: string 
   }, [view, qr]);
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center px-5 py-8">
+    <div className="relative min-h-screen flex flex-col items-center justify-center px-5 py-8">
+      <ThemeToggle className="absolute top-3 right-4" />
       <Logo />
 
       <div className="card-dark w-full max-w-[440px] rounded-[18px] px-9 pt-10 pb-8 text-center">
