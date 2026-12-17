@@ -8,6 +8,7 @@ import CTAFooter from "@/components/CTAFooter";
 import MobileStickyCta from "@/components/MobileStickyCta";
 import ScrollReveal from "@/components/ScrollReveal";
 import BackToTop from "@/components/BackToTop";
+import ScrollCue from "@/components/ScrollCue";
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
       <CTAFooter />
       <MobileStickyCta />
       <BackToTop />
+      <ScrollCue />
     </main>
   );
 }

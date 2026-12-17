@@ -40,9 +40,14 @@ function Logo() {
         priority
         className="theme-dark-only h-8 w-auto"
       />
-      <span className="theme-light-only text-[17px] font-bold tracking-[0.12em] text-ink">
-        PULSELOGICA
-      </span>
+      <Image
+        src="/assets/logo-light.png"
+        alt=""
+        width={120}
+        height={32}
+        priority
+        className="theme-light-only h-8 w-auto"
+      />
     </Link>
   );
 }
