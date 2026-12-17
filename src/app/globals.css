@@ -526,3 +526,13 @@ html.theme-changing *::after {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(6px); }
 }
+
+/* Trust strip number tiles. Dark amber is proposed, not yet approved. */
+:root {
+  --tile-bg: #0a0f1d;
+  --tile-fg: #f8f9fa;
+}
+:root[data-theme="dark"] {
+  --tile-bg: #ff7a00;
+  --tile-fg: #0a0f1d;
+}

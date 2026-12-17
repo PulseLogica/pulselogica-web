@@ -14,12 +14,22 @@ const PROOF_POINTS = [
 
 export default function TrustStrip() {
   return (
-    <section id="backs" className="scroll-mt-24 max-w-[1440px] mx-auto px-4 md:px-8 xl:px-20 pt-16 pb-12">
-      <h2 className="mb-3 text-[13px] font-semibold uppercase tracking-[0.16em] text-sec">What backs this up</h2>
-      <ol>
+    <section
+      id="backs"
+      aria-labelledby="backs-label"
+      className="scroll-mt-24 max-w-[1440px] mx-auto px-4 md:px-8 xl:px-20 pt-14 pb-24"
+    >
+      <p id="backs-label" className="mb-3 text-[13px] font-semibold uppercase tracking-[0.16em] text-sec">
+        What backs this up
+      </p>
+      <ol className="border-b border-line">
         {PROOF_POINTS.map((point) => (
-          <li key={point.number} className="flex flex-wrap items-baseline gap-x-8 gap-y-2 py-[22px]">
-            <span className="flex-[0_0_56px] text-[15px] font-semibold tracking-[0.12em] text-num">{point.number}</span>
+          <li key={point.number} className="flex flex-wrap items-center gap-x-8 gap-y-2 border-t border-line py-[22px]">
+            <span className="flex-[0_0_56px]">
+              <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-[var(--tile-bg)] text-[14px] font-semibold tracking-[0.06em] text-[var(--tile-fg)]">
+                {point.number}
+              </span>
+            </span>
             <h3 className="min-w-0 flex-[1_1_320px] text-[22px] font-semibold leading-[1.25] tracking-[-0.01em]">
               {point.claim}
             </h3>
