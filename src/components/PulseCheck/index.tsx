@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { QUESTIONS } from "./utils/constants";
 import type { ContactFormValues } from "./utils/schema";
 import { buildPulsePath, computeScoring, scoreFor } from "./utils/scoring";
@@ -91,6 +92,12 @@ export default function PulseCheck() {
         stage === "form" ? "pt-16" : "pt-8"
       }`}
     >
+      <Link
+        href="/"
+        className="annot absolute top-3.5 left-4 inline-flex items-center min-h-11 min-w-11 hover:text-ink transition"
+      >
+        ← Back home
+      </Link>
       <ThemeToggle className="absolute top-3 right-4" />
       {stage !== "form" && (
       <div className="absolute top-7 left-1/2 -translate-x-1/2 flex items-center gap-2 annot text-ink">
